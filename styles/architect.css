@@ -51,7 +51,7 @@ main{
 /* 16 px = 1 rem */
 .font-size{
     font-weight: 700;
-    font-size: 3rem;
+    font-size: 2.8rem;
 }
 
 /* for creating gap in all secetion in main */
@@ -69,11 +69,6 @@ main > section{
     align-items: center;
 }
 
-/* 16 px = 1 rem */
-.brand{
-    font-weight: 700;
-    font-size: 3rem;
-}
 
 .banner-description{
     font-size: 1rem;
@@ -132,6 +127,45 @@ main > section{
     font-weight: 500;
 }
 
+/* some facts related styles */
+
+.facts-container{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    
+
+}
+.fact-card{
+    border: 1px solid #FF900E;
+    border-radius: 8px;
+    width: 240px;
+    height: 240px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.fact-number{
+    font-size: 2.8rem;
+    font-weight: 600;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+.fact-name{
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-top: 10px;
+    color: #727272;
+    
+}
+
+.fact-description{
+    max-width:540px;
+    margin-bottom: 100px;
+}
+
 /* responsive media query */
 @media screen and (max-width:576px) {
     .navbar, 
@@ -140,12 +174,23 @@ main > section{
         flex-direction: column;
     }
 
-    .team-img-container{
-        grid-template-columns: repeat(1, 1fr);
+    .team-img-container, .facts-container{
+        grid-template-columns: 1fr;
+    }
+
+    .facts-container{
+
+        /* to make item in center we need to write justify-items: center; */
+        justify-items: center;
+        gap: 24px;
     }
     .team-features{
         margin-left: 20px;
     }
+    /* chatgpt */
+    /* .fact-description{
+        width: 100%;
+    } */
 
     
 }
